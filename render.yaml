@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ai-hustle-starter
+    env: static
+    buildCommand: null
+    staticPublishPath: ./

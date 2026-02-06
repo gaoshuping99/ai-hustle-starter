@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 AI 副业掘金罗盘 | AI Hustle Compass</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>AI Hustle Compass <span class="badge">2025</span></h1>
+            <p class="subtitle">低风险 · 高杠杆 · 自动化</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro-card">
+            <h2>🚀 为什么选择这三条路？</h2>
+            <p>我们利用 AI 杠杆，筛选出了三条最适合普通人起步的掘金路径。它们无需囤货，边际成本趋近于零。</p>
+        </section>
+
+        <section class="strategies">
+            <div class="card" id="card-digital">
+                <div class="icon">🛍️</div>
+                <h3>数字产品</h3>
+                <p>Notion 模板、提示词包、电子书。</p>
+                <div class="tag-group">
+                    <span class="tag">难度: ⭐⭐</span>
+                    <span class="tag">收益: ⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="detail">一次制作，无限销售。利用 AI 快速生成高价值内容。</p>
+            </div>
+
+            <div class="card" id="card-pod">
+                <div class="icon">👕</div>
+                <h3>POD 按需打印</h3>
+                <p>文创周边、T恤、手机壳。</p>
+                <div class="tag-group">
+                    <span class="tag">难度: ⭐⭐</span>
+                    <span class="tag">收益: ⭐⭐⭐⭐</span>
+                </div>
+                <p class="detail">无库存压力。Midjourney 设计，平台负责生产发货。</p>
+            </div>
+
+            <div class="card" id="card-niche">
+                <div class="icon">📝</div>
+                <h3>垂直内容站</h3>
+                <p>工具导航、Affiliate 博客。</p>
+                <div class="tag-group">
+                    <span class="tag">难度: ⭐⭐⭐</span>
+                    <span class="tag">收益: ⭐⭐⭐⭐</span>
+                </div>
+                <p class="detail">建立被动流量资产。睡觉时也在为你赚钱。</p>
+            </div>
+        </section>
+
+        <section class="calculator-section">
+            <h2>💰 搞钱计算器</h2>
+            <p>预测你的复利收益潜力</p>
+            
+            <div class="calc-box">
+                <div class="form-group">
+                    <label>选择模式</label>
+                    <select id="hustle-type">
+                        <option value="digital">数字产品 ($10/份)</option>
+                        <option value="pod">POD 周边 ($5/利润)</option>
+                        <option value="niche">内容站 ($0.5/点击)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>预估每日销量/点击量: <span id="volume-val">10</span></label>
+                    <input type="range" id="volume" min="1" max="100" value="10">
+                </div>
+
+                <div class="result-box">
+                    <div class="result-item">
+                        <span class="label">月收益预估</span>
+                        <span class="value" id="monthly-income">$0</span>
+                    </div>
+                    <div class="result-item highlight">
+                        <span class="label">年收益预估</span>
+                        <span class="value" id="yearly-income">$0</span>
+                    </div>
+                </div>
+                <p class="note">*仅为理论估算，实际收益取决于流量与转化率</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ by <span class="brand">Little Chubby Pudding</span> (OpenClaw)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
